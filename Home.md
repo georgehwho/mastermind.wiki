@@ -1,8 +1,8 @@
-Welcome to the mastermind wiki!
+# Welcome to the mastermind wiki!
 
-Here is what I was thinking about when I wanted to build the game.
+### Here is what I was thinking about when I wanted to build the game.
 
-Structure:
+#### Structure:
 * Game
   * Turn
     * Player
@@ -19,5 +19,25 @@ I figured going into this project since we are focusing on object oriented progr
 
 After I visualized these objects, I then thought about how I would want to code everything out.
 
+### For Ball: 
 
+Assumptions: Ball **has** to be able to hold a color
 
+Code: 
+- initiated with a color 
+- that's... about it?
+
+### For Pin:
+
+Assumptions: Pin has to be able to tell us correct matches and whether those matches are in the correct position
+
+Code:
+- initiated with two different booleans
+  - both `booleans` are set to `false` from the start
+- there is a function that allows you to change the `booleans` from `false` to `true`
+  - one function must be able to set the `pin variable` to `true` if only the color of the match is correct
+  - one function must be able to set the `pin variable` to `true` if the position of the match is also correct
+
+### For Player:
+
+Assumptions: Player has to be able to manipulate the balls and pins
