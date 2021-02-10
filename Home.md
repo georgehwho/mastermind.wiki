@@ -52,3 +52,24 @@ Code:
   - choosing the balls should allow you to set populate the balls given an input
 - ability to check a guess against their set balls.
 - ability to pick out the pins depending on a guess.
+
+### For Turn:
+
+Assumptions: Turn records the current game state and reports on whether a turn was won or lost.
+
+Code: 
+- initiate with the ability to interact with a player
+  - might need two different players but I can also see how you could do everything with just one player
+- ability to check if a guess was correct or not and report that result
+  - you can use the check guess method from within player
+- ability to get the pin results from the result and report that result
+  - this is important for game since it's gotta display the results in text format.
+
+### For Game:
+
+Assumptions: Game runs until a player quits or wins
+
+Code:
+- initiate with the ability to interact with a turn
+- ability to check to see if the game won or not
+- ability to display stats and track game state
