@@ -45,11 +45,14 @@ Assumptions: Player has to be able to manipulate the balls and pins
 Code:
 - initiated with the ability to store pins and balls
   - probably best to keep these empty from the start
-- ability to generated random balls OR choose the hidden balls.
+### CHOOSE ONE PATH 
+- 1. ability to generated random balls
   - generate function needs to be able to generate 4 random balls out of 4 colors
     - intermediate option: 6 balls out of 5 colors
     - advanced option: 8 balls out of 6 colors
+- 2. OR choose the hidden balls.
   - choosing the balls should allow you to set populate the balls given an input
+###
 - ability to check a guess against their set balls.
 - ability to pick out the pins depending on a guess.
 
